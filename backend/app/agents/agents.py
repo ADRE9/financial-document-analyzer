@@ -3,13 +3,9 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-
 from crewai.agents import Agent
-
-from tools import search_tool, FinancialDocumentTool
-
-### Loading LLM
-llm = llm
+from ..config import llm
+from ..tools.tools import search_tool, FinancialDocumentTool
 
 # Creating an Experienced Financial Analyst agent
 financial_analyst=Agent(

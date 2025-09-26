@@ -4,8 +4,8 @@ import uuid
 import asyncio
 
 from crewai import Crew, Process
-from agents import financial_analyst
-from task import analyze_financial_document
+from .agents.agents import financial_analyst
+from .tasks.task import analyze_financial_document
 
 app = FastAPI(title="Financial Document Analyzer")
 

@@ -1,8 +1,8 @@
 ## Importing libraries and files
 from crewai import Task
 
-from agents import financial_analyst, verifier
-from tools import search_tool, FinancialDocumentTool
+from ..agents.agents import financial_analyst, verifier
+from ..tools.tools import search_tool, FinancialDocumentTool
 
 ## Creating a task to help solve user's query
 analyze_financial_document = Task(
